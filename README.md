@@ -1,4 +1,8 @@
-# Scraping des bateaux-ecoles (mode simple)
+# Collecte de données sur les bateaux-écoles
+
+Ce script Python parcourt les pages départementales de [bateauxecoles.com](https://www.bateauxecoles.com) et exporte les établissements trouvés dans un fichier CSV dédoublonné. Il utilise Requests et Beautiful Soup. La collecte dépend de la disponibilité et de la structure du site source ; son résultat peut être incomplet ou devenir obsolète.
+
+Les options `--delay` et `--timeout` règlent respectivement le délai entre les requêtes et le délai maximal d'attente. Utiliser les données et la collecte conformément aux conditions applicables du site source.
 
 Ce dossier contient un script qui recupere les bateaux-ecoles en France et cree un tableau CSV.
 
